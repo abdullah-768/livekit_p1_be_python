@@ -1,0 +1,16 @@
+livekit
+livekit-agents
+livekit-plugins-silero
+python-dotenv
+
+# Local LLM (Ollama via OpenAI-compatible API)
+openai
+
+# Local STT
+faster-whisper
+
+# Local TTS (Microsoft Edge TTS - free, no API key)
+edge-tts
+
+# Audio processing
+soundfile
